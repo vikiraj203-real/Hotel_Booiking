@@ -4,13 +4,13 @@ This project addresses the high cancellation rates impacting City Hotel and Reso
 Core Objectives
 Identify Drivers: Determine why guests cancel (e.g., lead time, deposit types, or pricing).
 
-Revenue Impact: Quantify the financial gap caused by vacant rooms.
+**Revenue Impact**: Quantify the financial gap caused by vacant rooms.
 
-Optimization: Provide actionable advice to lower cancellation rates and improve occupancy.
+**Optimization**: Provide actionable advice to lower cancellation rates and improve occupancy.
 
-Technical Stack
-Tool: Jupyter Notebook
+**Technical Stack
+Tool**: Jupyter Notebook
 
-Language: Python
+**Language**: Python
 
-Key Libraries: Pandas for data manipulation, and Matplotlib/Seaborn for visual trend analysis.
+**Key Libraries**: Pandas for data manipulation, and Matplotlib/Seaborn for visual trend analysis.
